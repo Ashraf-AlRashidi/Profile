@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashraf Al-Rashidi - Portfolio</title>
+    <!-- Modern Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&family=Outfit:wght@300;400;500;700;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons (Feather Icons) -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <!-- Animated Interactive Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+    
+    <!-- Custom Cursors -->
+    <div id="cur"></div>
+    <div id="cur-follower"></div>
+
+    <!-- Navigation -->
+    <nav id="topbar">
+        <div class="nav-logo">
+            <span class="en-only">Ashraf<span class="dot">.</span></span>
+            <span class="ar-only">أشرف<span class="dot">.</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="#about"><span class="en-only">About</span><span class="ar-only">عني</span></a>
+            <a href="#projects"><span class="en-only">Work</span><span class="ar-only">أعمالي</span></a>
+            <a href="#certificates"><span class="en-only">Certificates</span><span class="ar-only">شهاداتي</span></a>
+            <a href="#skills"><span class="en-only">Skills</span><span class="ar-only">مهاراتي</span></a>
+            <a href="#contact"><span class="en-only">Contact</span><span class="ar-only">تواصل</span></a>
+        </div>
+        <div class="ctrl-right">
+            <div class="lang-switch-wrapper">
+                <input type="checkbox" id="lang-toggle-input" onchange="toggleLangSwitch()">
+                <label for="lang-toggle-input" class="lang-switch-label">
+                    <span class="lang-text en-text">EN</span>
+                    <span class="switch-ball"></span>
+                    <span class="lang-text ar-text">ع</span>
+                </label>
+            </div>
+            <a href="#contact" class="hire-btn">
+                <span class="en-only">Hire Me</span>
+                <span class="ar-only">وظّفني</span>
+            </a>
+        </div>
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-toggle" onclick="toggleMenu()">
+            <i data-feather="menu"></i>
+        </button>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main id="app-content">
+        <!-- HERO SECTION -->
+        <section id="hero" class="observe-me">
+            <div class="hero-content">
+                <div class="hero-badge fade-in-up">
+                    <span class="en-only">Software Engineer · Egypt · 2006</span>
+                    <span class="ar-only">مهندس برمجيات · مصر · ٢٠٠٦</span>
+                </div>
+                <h1 class="hero-title fade-in-up" style="animation-delay: 0.1s;">
+                    <span class="en-only">
+                        <span class="solid-text">ASHRAF</span><br>
+                        <span class="outline-text">AL-RASHIDI</span>
+                    </span>
+                    <span class="ar-only">
+                        <span class="solid-text">أشرف</span><br>
+                        <span class="outline-text">الرشيدي</span>
+                    </span>
+                </h1>
+                <div class="hero-typing-area fade-in-up" id="hero-typing-container" style="animation-delay: 0.2s;">
+                    <!-- The typing script will inject spans here -->
+                    <span class="typing-cursor"></span>
+                </div>
+                <div class="hero-actions fade-in-up" style="animation-delay: 0.3s;">
+                    <a href="#projects" class="btn-primary">
+                        <span class="en-only">Explore Work</span>
+                        <span class="ar-only">استكشف أعمالي</span>
+                        <i data-feather="arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn-secondary">
+                        <span class="en-only">Get In Touch</span>
+                        <span class="ar-only">تواصل معي</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper fade-in-up" style="animation-delay: 0.4s;">
+                <div class="image-border-glow"></div>
+                <div class="image-container">
+                    <!-- Placeholder for User's image 1.jpg -->
+                    <img src="1.jpg" alt="Ashraf Al-Rashidi Profile" id="profile-img" onerror="this.src='https://via.placeholder.com/350x450/111/444?text=1.jpg'">
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="observe-me">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">
+                    <span class="en-only">About <span class="highlight">Me</span></span>
+                    <span class="ar-only">عن <span class="highlight">نفسي</span></span>
+                </h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text fade-in-up">
+                    <p class="en-only">Computer Science student at <strong>Alamein International University</strong>. I am passionate about creating efficient, scalable software and engaging user experiences.</p>
+                    <p class="ar-only">طالب علوم حاسوب في <strong>جامعة العلمين الدولية</strong>. شغوف بكتابة كود بيحل مشاكل فعلية وتصميم تجارب مستخدم ممتعة.</p>
+                    
+                    <p class="en-only mt-4">Currently an active member of <strong>IEEE</strong> and <strong>ICPC</strong>, continually sharpening my algorithmic problem-solving and technical leadership skills.</p>
+                    <p class="ar-only mt-4">عضو فعال حالياً في <strong>IEEE</strong> و <strong>ICPC</strong>، شغال دايماً على تطوير مهاراتي في حل المشكلات والقيادة التقنية.</p>
+                </div>
+                
+                <div class="about-stats-grid fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon"><i data-feather="book-open"></i></div>
+                        <div class="stat-info">
+                            <span class="stat-label en-only">University (GPA 3.1)</span>
+                            <span class="stat-label ar-only">الجامعة (معدل 3.1)</span>
+                            <span class="stat-value">AIU '29</span>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon"><i data-feather="award"></i></div>
+                        <div class="stat-info">
+                            <span class="stat-label en-only">Organizations</span>
+                            <span class="stat-label ar-only">منظمات</span>
+                            <span class="stat-value">ICPC & IEEE</span>
+                        </div>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <div class="stat-icon"><i data-feather="crosshair"></i></div>
+                        <div class="stat-info">
+                            <span class="stat-label en-only">Status</span>
+                            <span class="stat-label ar-only">الحالة</span>
+                            <span class="stat-value text-glow-green">
+                                <span class="pulse-dot"></span>
+                                <span class="en-only">Available</span>
+                                <span class="ar-only">متاح</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="observe-me">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">
+                    <span class="en-only">Selected <span class="highlight">Work</span></span>
+                    <span class="ar-only">أبرز <span class="highlight">أعمالي</span></span>
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: Supermarket Management -->
+                <div class="project-card glass-card fade-in-up">
+                    <div class="card-glow-bar color-cyan"></div>
+                    <div class="project-num en-only">PROJECT 01</div><div class="project-num ar-only">مشروع ٠١</div>
+                    <h3 class="project-title en-only">Supermarket Management</h3><h3 class="project-title ar-only">نظام السوبرماركت</h3>
+                    <p class="project-desc en-only">Comprehensive inventory and sales system built with pure Java OOP (Encapsulation, Inheritance, Polymorphism).</p>
+                    <p class="project-desc ar-only">نظام متكامل للمخزون والمبيعات مبني بـ Java. تطبيق عملي لجميع مفاهيم الـ OOP.</p>
+                    <div class="project-tags">
+                        <span>Java</span><span>OOP</span><span>CLI System</span>
+                    </div>
+                    <button class="project-link" onclick="openProjectModal('supermarket')">
+                        <span class="en-only">View Details</span><span class="ar-only">التفاصيل</span> <i data-feather="arrow-up-right"></i>
+                    </button>
+                </div>
+
+                <!-- Project 2: AshrafTools -->
+                <div class="project-card glass-card fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="card-glow-bar color-purple"></div>
+                    <div class="project-num en-only">PROJECT 02</div><div class="project-num ar-only">مشروع ٠٢</div>
+                    <h3 class="project-title en-only">AshrafTools</h3><h3 class="project-title ar-only">أشرف تولز</h3>
+                    <p class="project-desc en-only">Student helper platform featuring image-to-PDF conversion and code submission utilities solving real AIU friction.</p>
+                    <p class="project-desc ar-only">منصة مساعدة للطلاب لتحويل الصور لـ PDF لحل مشاكل حقيقية متكررة للطلاب.</p>
+                    <div class="project-tags">
+                        <span>Python</span><span>Web</span><span>Automation</span>
+                    </div>
+                    <button class="project-link" onclick="openProjectModal('ashraftools')">
+                        <span class="en-only">View Details</span><span class="ar-only">التفاصيل</span> <i data-feather="arrow-up-right"></i>
+                    </button>
+                </div>
+
+                <!-- Project 3: Airline Management -->
+                <div class="project-card glass-card fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="card-glow-bar color-amber"></div>
+                    <div class="project-num en-only">PROJECT 03</div><div class="project-num ar-only">مشروع ٠٣</div>
+                    <h3 class="project-title en-only">Airline Management</h3><h3 class="project-title ar-only">إدارة الطيران</h3>
+                    <p class="project-desc en-only">Robust scheduling and passenger management system implementing advanced Java Design Patterns.</p>
+                    <p class="project-desc ar-only">نظام لإدارة الرحلات والمسافرين. تطبيق قوي للـ Design Patterns في الجافا.</p>
+                    <div class="project-tags">
+                        <span>Java</span><span>Design Patterns</span><span>Architecture</span>
+                    </div>
+                    <button class="project-link" onclick="openProjectModal('airline')">
+                        <span class="en-only">View Details</span><span class="ar-only">التفاصيل</span> <i data-feather="arrow-up-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATES SECTION -->
+        <section id="certificates" class="observe-me">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">
+                    <span class="en-only">My <span class="highlight">Certificates</span></span>
+                    <span class="ar-only"><span class="highlight">شهاداتي</span></span>
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="certs-grid">
+                <!-- Cert 1: Physics -->
+                <div class="cert-card glass-card fade-in-up">
+                    <div class="cert-icon"><i data-feather="award"></i></div>
+                    <div class="cert-info">
+                        <h3 class="en-only">Physics Specialization</h3>
+                        <h3 class="ar-only">تخصص الفيزياء</h3>
+                        <p class="cert-issuer en-only">Coursera · American Universities</p>
+                        <p class="cert-issuer ar-only">كورسيرا · جامعات أمريكية</p>
+                    </div>
+                </div>
+
+                <!-- Cert 2: Java -->
+                <div class="cert-card glass-card fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="cert-icon"><i data-feather="terminal"></i></div>
+                    <div class="cert-info">
+                        <h3 class="en-only">Java Programming</h3>
+                        <h3 class="ar-only">برمجة جافا</h3>
+                        <p class="cert-issuer en-only">Professional Certification</p>
+                        <p class="cert-issuer ar-only">شهادة احترافية</p>
+                    </div>
+                </div>
+
+                <!-- Cert 3: Supermarket -->
+                <div class="cert-card glass-card fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="cert-icon"><i data-feather="shopping-cart"></i></div>
+                    <div class="cert-info">
+                        <h3 class="en-only">Supermarket System</h3>
+                        <h3 class="ar-only">نظام السوبرماركت</h3>
+                        <p class="cert-issuer en-only">Project Completion Certificate</p>
+                        <p class="cert-issuer ar-only">شهادة إتمام المشروع</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="observe-me">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">
+                    <span class="en-only">Tech <span class="highlight">Stack</span></span>
+                    <span class="ar-only">الـ<span class="highlight">تقنيات</span></span>
+                </h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="skills-grid fade-in-up">
+                <div class="skill-category glass-card">
+                    <h4 class="en-only text-cyan">Languages</h4><h4 class="ar-only text-cyan">لغات</h4>
+                    <div class="pill-container">
+                        <span class="pill">Java</span><span class="pill">Python</span><span class="pill">JavaScript</span><span class="pill">HTML/CSS</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <h4 class="en-only text-purple">Core Skills</h4><h4 class="ar-only text-purple">الأساسيات</h4>
+                    <div class="pill-container">
+                        <span class="pill">OOP</span><span class="pill">Algorithms (ICPC)</span><span class="pill">Design Patterns</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-card">
+                    <h4 class="en-only text-amber">Tools & Envs</h4><h4 class="ar-only text-amber">الأدوات</h4>
+                    <div class="pill-container">
+                        <span class="pill">Git/GitHub</span><span class="pill">Linux</span><span class="pill">Docker</span><span class="pill">IntelliJ</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="observe-me">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">
+                    <span class="en-only">Get In <span class="highlight">Touch</span></span>
+                    <span class="ar-only">تواصل <span class="highlight">معي</span></span>
+                </h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-cta fade-in-up">
+                    <h3 class="en-only">Got an idea?<br><span class="highlight">Let's build it.</span></h3>
+                    <h3 class="ar-only">عندك فكرة؟<br><span class="highlight">يلا نبنيها.</span></h3>
+                    <p class="en-only">Currently open to software engineering internships, open-source collaborations, and innovative projects. Let's create something awesome together.</p>
+                    <p class="ar-only">متاح حالياً لأي فرص تدريب في هندسة البرمجيات، أو مشاريع مفتوحة المصدر. خلينا نبني حاجة قوية سوا.</p>
+                </div>
+
+                <div class="contact-links fade-in-up" style="animation-delay: 0.2s;">
+                    <a href="mailto:ashraf.al.rashidi06@gmail.com" class="contact-card glass-card">
+                        <div class="icon-box"><i data-feather="mail"></i></div>
+                        <div class="contact-details">
+                            <span class="c-label en-only">Email</span><span class="c-label ar-only">إيميل</span>
+                            <span class="c-value">ashraf.al.rashidi06@gmail.com</span>
+                        </div>
+                        <i data-feather="arrow-up-right" class="arrow-icon"></i>
+                    </a>
+                    <a href="tel:01032802206" class="contact-card glass-card">
+                        <div class="icon-box"><i data-feather="phone"></i></div>
+                        <div class="contact-details">
+                            <span class="c-label en-only">Phone</span><span class="c-label ar-only">هاتف</span>
+                            <span class="c-value">01032802206</span>
+                        </div>
+                        <i data-feather="arrow-up-right" class="arrow-icon"></i>
+                    </a>
+                    <a href="https://github.com/Ashraf-AlRashidi" target="_blank" class="contact-card glass-card">
+                        <div class="icon-box"><i data-feather="github"></i></div>
+                        <div class="contact-details">
+                            <span class="c-label">GitHub</span>
+                            <span class="c-value">Ashraf-AlRashidi</span>
+                        </div>
+                        <i data-feather="arrow-up-right" class="arrow-icon"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/ashraf-al-rashidi-68141b272" target="_blank" class="contact-card glass-card">
+                        <div class="icon-box"><i data-feather="linkedin"></i></div>
+                        <div class="contact-details">
+                            <span class="c-label">LinkedIn</span>
+                            <span class="c-value">ashraf-al-rashidi</span>
+                        </div>
+                        <i data-feather="arrow-up-right" class="arrow-icon"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Global Project Modal Overlay -->
+    <div id="project-modal" class="modal-overlay">
+        <div class="modal-container glass-card">
+            <button class="modal-close" onclick="closeProjectModal()">
+                <i data-feather="x"></i>
+            </button>
+            <div class="modal-content-area" id="modal-body">
+                <!-- Content injected dynamically via JS -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="glass-footer">
+        <div class="footer-content">
+            <span class="f-brand">Ashraf Al-Rashidi © <span id="year">2026</span></span>
+            <div class="f-social">
+                <span class="en-only">Built with Passion</span>
+                <span class="ar-only">صُنع بشغف</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Logic -->
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
